@@ -1,1 +1,3 @@
-Welcome to the kjv wiki!
+Welcome to the King James Bible on the Blockchain Project.
+
+
