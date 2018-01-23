@@ -1,5 +1,7 @@
 ## Genesis
 
+[< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)
+
 ### Chapter 3
 
 1 Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
