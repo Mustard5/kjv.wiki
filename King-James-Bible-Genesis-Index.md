@@ -1,14 +1,6 @@
 Welcome to the King James Bible on the Blockchain Project.  This is the  Genesis index.
 
-Genesis Chapter[ 1 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[ 2 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)[ 3 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)[ 4 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4)[ 5 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5)[ 6 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)
-
-[Genesis - Chapter 7](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7)
-
-[Genesis - Chapter 8](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8)
-
-[Genesis - Chapter 9](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9)
-
-[Genesis - Chapter 10](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10)
+Genesis Chapter[ 1 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[ 2 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)[ 3 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)[ 4 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4)[ 5 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5)[ 6 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)[ 7 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7)[ 8 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8)[ 9 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9)[ 10 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10)
 
 [Genesis - Chapter 11](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-11)
 
