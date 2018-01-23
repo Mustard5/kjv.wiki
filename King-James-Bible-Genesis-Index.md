@@ -2,13 +2,7 @@ Welcome to the King James Bible on the Blockchain Project.  This is the  Genesis
 
 Genesis Chapter[ 1 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[ 2 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)[ 3 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)[ 4 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4)[ 5 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5)[ 6 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)[ 7 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7)[ 8 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8)[ 9 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9)[ 10 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10)[ 11 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-11)[ 12 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-12)[ 13 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-13)[ 14 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-14)[ 15 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-15)[ 16 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-16)[ 17 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-17)[ 18 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-18)[ 19 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-19)[ 20 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-20)
 
-[Genesis - Chapter 21](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-21)
-
-[Genesis - Chapter 22](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-22)
-
-[Genesis - Chapter 23](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-23)
-
-[Genesis - Chapter 24](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-24)
+[ 21 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-21)[ 22 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-22)[ 23 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-23)[ 24 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-24)
 
 [Genesis - Chapter 25](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-25)
 
