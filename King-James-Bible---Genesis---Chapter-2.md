@@ -2,7 +2,7 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
-[< back](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)
+[< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[next chapter >](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)
 
 ### Chapter 2
 
