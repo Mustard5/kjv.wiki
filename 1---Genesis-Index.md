@@ -21,3 +21,5 @@
 [Genesis - Chapter 11](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-11)
 
 [Genesis - Chapter 12](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-12)
+
+[Genesis - Chapter 13](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-13)
