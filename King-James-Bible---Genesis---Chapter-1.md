@@ -67,4 +67,4 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 31 And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.
 
 ---
-![King James Bible.jpg](https://steemitimages.com/DQmWNAmVvMDMULGEDS9fUuNNqpunehtzYRbRm2WazAVvZaG/King%20James%20Bible.jpg)
+<center>![King James Bible.jpg](https://steemitimages.com/DQmWNAmVvMDMULGEDS9fUuNNqpunehtzYRbRm2WazAVvZaG/King%20James%20Bible.jpg)</center>
