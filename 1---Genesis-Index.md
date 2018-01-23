@@ -31,3 +31,5 @@
 [Genesis - Chapter 16](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-16)
 
 [Genesis - Chapter 17](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-17)
+
+[Genesis - Chapter 18](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-18)
