@@ -27,3 +27,5 @@
 [Genesis - Chapter 14](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-14)
 
 [Genesis - Chapter 15](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-15)
+
+[Genesis - Chapter 16](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-16)
