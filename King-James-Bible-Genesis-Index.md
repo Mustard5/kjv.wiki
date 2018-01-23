@@ -1,4 +1,4 @@
-Welcome the King James Bible on the Blockchain Project, Genesis index.
+Welcome to the King James Bible on the Blockchain Project.  This is the  Genesis index.
 
 [Genesis - Chapter 1](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)
 
