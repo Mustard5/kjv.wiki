@@ -15,3 +15,5 @@
 [Genesis - Chapter 8](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-8)
 
 [Genesis - Chapter 9](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-9)
+
+[Genesis] - Chapter 10](https://github.com/Mustard5/kjv/wiki/King-James-Bible---Genesis---Chapter-10)
