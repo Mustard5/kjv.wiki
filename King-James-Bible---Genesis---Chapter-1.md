@@ -2,6 +2,8 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+[next chapter>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)
+
 ### Chapter 1
 
 1 In the beginning God created the heaven and the earth.
