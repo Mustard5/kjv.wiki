@@ -1,12 +1,6 @@
 Welcome to the King James Bible on the Blockchain Project.  This is the  Genesis index.
 
-Genesis Chapter[ 1 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[ 2 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)[ 3 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)
-
-[Genesis - Chapter 4](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4)
-
-[Genesis - Chapter 5](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5)
-
-[Genesis - Chapter 6](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)
+Genesis Chapter[ 1 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[ 2 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)[ 3 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)[ 4 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4)[ 5 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5)[ 6 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)
 
 [Genesis - Chapter 7](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7)
 
