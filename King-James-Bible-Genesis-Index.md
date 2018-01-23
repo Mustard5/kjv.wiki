@@ -4,46 +4,4 @@ Genesis Chapter
 
 [ 1 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[ 2 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)[ 3 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)[ 4 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4)[ 5 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5)[ 6 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)[ 7 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7)[ 8 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8)[ 9 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9)[ 10 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10)[ 11 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-11)[ 12 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-12)[ 13 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-13)[ 14 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-14)[ 15 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-15)[ 16 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-16)[ 17 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-17)[ 18 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-18)[ 19 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-19)[ 20 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-20)[ 21 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-21)[ 22 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-22)[ 23 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-23)[ 24 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-24)[ 25 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-25)
 
-[ 26 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-26)[ 27 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-27)[ 28 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-28)[ 29 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-29)
-
-[Genesis - Chapter 30](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-30)
-
-[Genesis - Chapter 31](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-31)
-
-[Genesis - Chapter 32](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-32)
-
-[Genesis - Chapter 33](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-33)
-
-[Genesis - Chapter 34](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-34)
-
-[Genesis - Chapter 35](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-35)
-
-[Genesis - Chapter 36](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-36)
-
-[Genesis - Chapter 37](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-37)
-
-[Genesis - Chapter 38](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-38)
-
-[Genesis - Chapter 39](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-39)
-
-[Genesis - Chapter 40](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-40)
-
-[Genesis - Chapter 41](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-41)
-
-[Genesis - Chapter 42](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-42)
-
-[Genesis - Chapter 43](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-43)
-
-[Genesis - Chapter 44](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-44)
-
-[Genesis - Chapter 45](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-45)
-
-[Genesis - Chapter 46](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-46)
-
-[Genesis - Chapter 47](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-47)
-
-[Genesis - Chapter 48](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-48)
-
-[Genesis - Chapter 49](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-49)
-
-[Genesis - Chapter 50](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-50)
+[ 26 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-26)[ 27 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-27)[ 28 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-28)[ 29 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-29)[ 30 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-30)[ 31 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-31)[ 32 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-32)[ 33 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-33)[ 34 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-34)[ 35 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-35)[ 36 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-36)[ 37 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-37)[ 38 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-38)[ 39 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-39)[ 40 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-40)[ 41 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-41)[ 42 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-42)[ 43 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-43)[ 44 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-44)[ 45 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-45)[ 46 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-46)[ 47 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-47)[ 48 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-48)[ 49 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-49)[ 50 ](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-50)
