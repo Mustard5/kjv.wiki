@@ -2,7 +2,13 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
-[next chapter>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)[next chapter >](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)
+
+---
 
 ### Chapter 1
 
@@ -67,6 +73,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 30 And to every beast of the earth, and to every fowl of the air, and to every thing that creepeth upon the earth, wherein there is life, I have given every green herb for meat: and it was so.
 
 31 And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)[next chapter >](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-2)
 
 ---
 
