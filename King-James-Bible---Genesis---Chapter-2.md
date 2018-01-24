@@ -2,7 +2,13 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
-[< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1)[ next chapter >](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)
+
+---
 
 ### Chapter 2
 
@@ -55,6 +61,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 24 Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.
 
 25 And they were both naked, the man and his wife, and were not ashamed.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-1) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-3)
 
 ---
 
