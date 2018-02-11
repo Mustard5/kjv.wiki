@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-18) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-20)
+
+---
+
 ### Chapter 19
 
 1 And there came two angels to Sodom at even; and Lot sat in the gate of Sodom: and Lot seeing them rose up to meet them; and he bowed himself with his face toward the ground;
@@ -79,6 +87,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 37 And the first born bare a son, and called his name Moab: the same is the father of the Moabites unto this day.
 
 38 And the younger, she also bare a son, and called his name Benammi: the same is the father of the children of Ammon unto this day.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-18) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-20)
 
 ---
 
