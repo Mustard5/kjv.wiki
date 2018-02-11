@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)
+
+---
+
 ### Chapter 5
 
 
@@ -68,6 +76,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 31 And all the days of Lamech were seven hundred seventy and seven years: and he died.
 
 32 And Noah was five hundred years old: and Noah begat Shem, Ham, and Japheth.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-4) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6)
 
 ---
 
