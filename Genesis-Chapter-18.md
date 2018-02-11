@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-17) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-19)
+
+---
+
 ### Chapter 18
 
 1 And the Lord appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day;
@@ -69,6 +77,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 32 And he said, Oh let not the Lord be angry, and I will speak yet but this once: Peradventure ten shall be found there. And he said, I will not destroy it for ten's sake.
 
 33 And the Lord went his way, as soon as he had left communing with Abraham: and Abraham returned unto his place.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-17) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-19)
 
 ---
 
