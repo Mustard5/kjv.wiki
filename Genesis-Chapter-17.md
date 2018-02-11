@@ -1,6 +1,14 @@
-A project to record the King James Version of the Bible on the Steem blockchain.
+ project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-16) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-18)
+
+---
 
 ### Chapter 17
 
@@ -57,6 +65,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 26 In the selfsame day was Abraham circumcised, and Ishmael his son.
 
 27 And all the men of his house, born in the house, and bought with money of the stranger, were circumcised with him.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-16) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-18)
 
 ---
 
