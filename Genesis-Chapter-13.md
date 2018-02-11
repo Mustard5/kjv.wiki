@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-12) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-14)
+
+---
+
 ### Chapter 13
 
 1 And Abram went up out of Egypt, he, and his wife, and all that he had, and Lot with him, into the south.
@@ -39,6 +47,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 17 Arise, walk through the land in the length of it and in the breadth of it; for I will give it unto thee.
 
 18 Then Abram removed his tent, and came and dwelt in the plain of Mamre, which is in Hebron, and built there an altar unto the Lord.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-12) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-14)
 
 ---
 
