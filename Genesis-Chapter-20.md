@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-19) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-21)
+
+---
+
 ### Chapter 20
 
 1 And Abraham journeyed from thence toward the south country, and dwelled between Kadesh and Shur, and sojourned in Gerar.
@@ -39,6 +47,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 17 So Abraham prayed unto God: and God healed Abimelech, and his wife, and his maidservants; and they bare children.
 
 18 For the Lord had fast closed up all the wombs of the house of Abimelech, because of Sarah Abraham's wife.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-19) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-21)
 
 ---
 
