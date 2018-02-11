@@ -1,6 +1,15 @@
 A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9)
+
+---
+
 ### Chapter 8
 
 1 And God remembered Noah, and every living thing, and all the cattle that was with him in the ark: and God made a wind to pass over the earth, and the waters assuaged;
@@ -46,6 +55,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 21 And the Lord smelled a sweet savour; and the Lord said in his heart, I will not again curse the ground any more for man's sake; for the imagination of man's heart is evil from his youth; neither will I again smite any more every thing living, as I have done.
 
 22 While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9)
 
 ---
 
