@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christianity/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christianity/@kjv/king-james-bible-genesis-chapter-3) - [next chapter >>](https://steemit.com/christianity/@kjv/king-james-bible-genesis-chapter-5)
+
+---
+
 ### Chapter 4
 
 1 And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the Lord.
@@ -55,6 +63,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 25 And Adam knew his wife again; and she bare a son, and called his name Seth: For God, said she, hath appointed me another seed instead of Abel, whom Cain slew.
 
 26 And to Seth, to him also there was born a son; and he called his name Enos: then began men to call upon the name of the Lord.
+
+---
+
+[Genesis Index](https://steemit.com/christianity/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christianity/@kjv/king-james-bible-genesis-chapter-3) - [next chapter >>](https://steemit.com/christianity/@kjv/king-james-bible-genesis-chapter-5)
 
 ---
 
