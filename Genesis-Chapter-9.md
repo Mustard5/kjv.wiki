@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10)
+
+---
+
 ### Chapter 9
 
 1 And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth.
@@ -61,6 +69,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 28 And Noah lived after the flood three hundred and fifty years.
 
 29 And all the days of Noah were nine hundred and fifty years: and he died.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10)
 
 ---
 
