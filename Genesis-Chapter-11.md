@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-12)
+
+---
+
 ### Chapter 11
 
 1 And the whole earth was of one language, and of one speech.
@@ -67,6 +75,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 31 And Terah took Abram his son, and Lot the son of Haran his son's son, and Sarai his daughter in law, his son Abram's wife; and they went forth with them from Ur of the Chaldees, to go into the land of Canaan; and they came unto Haran, and dwelt there.
 
 32 And the days of Terah were two hundred and five years: and Terah died in Haran.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-10) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-12)
 
 ---
 
