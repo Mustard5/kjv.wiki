@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-13) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-15)
+
+---
+
 ### Chapter 14
 
 1 And it came to pass in the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of nations;
@@ -51,6 +59,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 23 That I will not take from a thread even to a shoelatchet, and that I will not take any thing that is thine, lest thou shouldest say, I have made Abram rich:
 
 24 Save only that which the young men have eaten, and the portion of the men which went with me, Aner, Eshcol, and Mamre; let them take their portion.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-13) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-15)
 
 ---
 
