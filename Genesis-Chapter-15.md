@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-14) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-16)
+
+---
+
 ### Chapter 15
 
 1 After these things the word of the Lord came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward.
@@ -45,6 +53,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 20 And the Hittites, and the Perizzites, and the Rephaims,
 
 21 And the Amorites, and the Canaanites, and the Girgashites, and the Jebusites.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-14) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-16)
 
 ---
 
