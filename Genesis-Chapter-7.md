@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8)
+
+---
+
 ### Chapter 7
 
 1 And the Lord said unto Noah, Come thou and all thy house into the ark; for thee have I seen righteous before me in this generation.
@@ -51,6 +59,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 23 And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained alive, and they that were with him in the ark.
 
 24 And the waters prevailed upon the earth an hundred and fifty days.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-6) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-8)
 
 ---
 
