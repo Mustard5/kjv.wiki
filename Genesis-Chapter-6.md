@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7)
+
+---
+
 ### Chapter 6
 
 1 And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
@@ -47,6 +55,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 21 And take thou unto thee of all food that is eaten, and thou shalt gather it to thee; and it shall be for food for thee, and for them.
 
 22 Thus did Noah; according to all that God commanded him, so did he.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-5) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-7)
 
 ---
 
