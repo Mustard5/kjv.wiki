@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-11)
+
+---
+
 ### Chapter 10
 
 1 Now these are the generations of the sons of Noah, Shem, Ham, and Japheth: and unto them were sons born after the flood.
@@ -67,6 +75,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 31 These are the sons of Shem, after their families, after their tongues, in their lands, after their nations.
 
 32 These are the families of the sons of Noah, after their generations, in their nations: and by these were the nations divided in the earth after the flood.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-9) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-11)
 
 ---
 
