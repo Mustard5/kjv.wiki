@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-11) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-13)
+
+---
+
 ### Chapter 12
 
 1 Now the Lord had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee:
@@ -43,6 +51,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 19 Why saidst thou, She is my sister? so I might have taken her to me to wife: now therefore behold thy wife, take her, and go thy way.
 
 20 And Pharaoh commanded his men concerning him: and they sent him away, and his wife, and all that he had.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-11) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-13)
 
 ---
 
