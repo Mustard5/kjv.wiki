@@ -2,6 +2,14 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 
 ## Genesis
 
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-15) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-17)
+
+---
+
 ### Chapter 16
 
 1 Now Sarai Abram's wife bare him no children: and she had an handmaid, an Egyptian, whose name was Hagar.
@@ -35,6 +43,12 @@ A project to record the King James Version of the Bible on the Steem blockchain.
 15 And Hagar bare Abram a son: and Abram called his son's name, which Hagar bare, Ishmael.
 
 16 And Abram was fourscore and six years old, when Hagar bare Ishmael to Abram.
+
+---
+
+[Genesis Index](https://steemit.com/christian/@kjv/king-james-bible-genesis-index)
+
+[<< previous chapter](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-15) - [next chapter >>](https://steemit.com/christian/@kjv/king-james-bible-genesis-chapter-17)
 
 ---
 
